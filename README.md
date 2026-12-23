@@ -1,5 +1,9 @@
 # Agama Finance Soroban Contracts
 
+> **First version, on testnet.** The current system, deployed on Stellar mainnet, is in
+> [agama-stellar-vaults](https://github.com/agamafinance/agama-stellar-vaults). This repository is kept for reference and for
+> the Tranche 1 evidence.
+
 Private Credit Yield Vaults on Stellar · **[Try the app](https://app.agama.finance/stellar)**
 
 **Tranche 1 evidence:** [`docs/TRANCHE1_EVIDENCE.md`](docs/TRANCHE1_EVIDENCE.md). Every
